@@ -1,0 +1,3 @@
+# Ignore YouTube Partner Scraper generated CSV files
+youtube_partners_master.csv
+youtube_partners_*.csv
